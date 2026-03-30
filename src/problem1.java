@@ -1,11 +1,11 @@
 public class problem1 {
     public static void main(String[] args) {
-        double cp = 129 ;
-        double sp = 191;
-        double profit = sp-cp;
-        double pp = (profit/cp) * 100;
+        int pens=14;
+        int students=3;
+        int remaider = pens % students;
+        int pens_per_stu= pens/students;
         
-        System.out.println("The cost price is INR"+cp+"and selling price is INR"+sp+"\n Profit is INR"+profit+"and the profit percentage is INR"+pp);
+        System.out.println("The Pen Per Student is"+pens_per_stu+"and the remaining pen not distributed is"+remaider);
 
     }
 }
