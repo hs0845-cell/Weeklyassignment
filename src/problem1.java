@@ -1,11 +1,11 @@
 public class problem1 {
     public static void main(String[] args) {
-        int maths = 97 ;
-        int physics = 98;
-        int chem = 99;
+        double cp = 129 ;
+        double sp = 191;
+        double profit = sp-cp;
+        double pp = (profit/cp) * 100;
         
-        double avg = (maths+physics+chem)/3;
-        
-        System.out.println("Sam's Average mark in PCM is:" + avg);
+        System.out.println("The cost price is INR"+cp+"and selling price is INR"+sp+"\n Profit is INR"+profit+"and the profit percentage is INR"+pp);
+
     }
 }
