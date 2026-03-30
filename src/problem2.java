@@ -2,15 +2,13 @@ import java.util.Scanner;
 public class problem2 {
     public static void main(String[] args) {
         Scanner sc= new Scanner(System.in);
-        System.out.println("enter 1st number");
-        int num1=sc.nextInt();
-        System.out.println("enter 2nd number");
-        int num2=sc.nextInt();
-        int sum=num1+num2;
-        int diff=num1-num2;
-        int product=num1*num2;
-        int quotient=num1/num2;
-        System.out.println("The addition, subtraction, multiplication, and division value of 2 numbers"+num1+"and"+num2+"is"+sum+","+diff+","+product+","+quotient);
+        System.out.println("enter base");
+        int base=sc.nextInt();
+        System.out.println("enter height");
+        int height=sc.nextInt();
+        double area_cm= 0.5*base*height;
+        double area_in= area_cm*2.54;
+        System.out.println("The Area of the triangle in sq in is"+area_in+"and sq cm is"+area_cm);
     }
 }
 
