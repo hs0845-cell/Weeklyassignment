@@ -2,10 +2,11 @@ import java.util.Scanner;
 public class problem2 {
     public static void main(String[] args) {
         Scanner sc= new Scanner(System.in);
-        System.out.println("Enter the perimeter");
-        double perimeter= sc.nextDouble();
-        double side=perimeter/4;
-        System.out.println("The length of the side is"+side+" whose perimeter is"+perimeter);
+        System.out.println("Enter distance in ft");
+        double feet= sc.nextDouble();
+        double yards=feet/3;
+        double miles=yards/1760;
+        System.out.println("The distance in yards is"+yards+"while the distance in miles is"+miles);
     }
 }
 
